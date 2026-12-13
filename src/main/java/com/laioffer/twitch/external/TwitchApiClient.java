@@ -1,8 +1,6 @@
 package com.laioffer.twitch.external;
 
-
 // imports...
-
 
 import com.laioffer.twitch.external.model.ClipResponse;
 import com.laioffer.twitch.external.model.GameResponse;
@@ -12,9 +10,7 @@ import org.springframework.cloud.openfeign.FeignClient;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 
-
 import java.util.List;
-
 
 @FeignClient(name = "twitch-api")
 public interface TwitchApiClient {
