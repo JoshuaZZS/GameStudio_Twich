@@ -39,9 +39,15 @@ spring:
       schema-locations: "classpath:database-init.sql"
 
 
+  cache:
+    caffeine:
+      spec: expireAfterWrite=1m
+
+
 logging:
   level:
     org.apache.coyote.http11.Http11InputBuffer: TRACE # Incoming http requests
     com.laioffer.twitch.external.TwitchApiClient: DEBUG
     org.springframework.jdbc.datasource.init: DEBUG
     org.springframework.jdbc.core: DEBUG # SQL
+
