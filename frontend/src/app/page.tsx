@@ -9,6 +9,7 @@ import {
 } from "@/services/api";
 import Sider from "@/components/Sider";
 import CustomSearch from "@/components/CustomSearch";
+import Home from "@/components/Home";
 
 export default function DashboardHomePage() {
   const [topGames, setTopGames] = useState<Game[]>([]);
@@ -110,6 +111,13 @@ export default function DashboardHomePage() {
               local page memory.
             </p>
           </div>
+
+          <Home
+            resources={resources}
+            loggedIn={false}
+            favoriteItems={{}}
+            onFavoriteChange={() => {}}
+          />
         </main>
       </div>
     </div>
