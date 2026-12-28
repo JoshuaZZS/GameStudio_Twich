@@ -7,6 +7,7 @@ import {
   searchGameById,
   getRecommendations,
 } from "@/services/api";
+import Sider from "@/components/Sider";
 
 export default function DashboardHomePage() {
   const [topGames, setTopGames] = useState<Game[]>([]);
@@ -65,7 +66,12 @@ export default function DashboardHomePage() {
         {/* Sidebar Shell Placeholder Container */}
         <aside className="hidden md:flex h-full w-[260px] flex-col border-r border-[#1f1f23] bg-[#1f1f23]/40 p-4">
           <span className="text-xs text-zinc-500 font-semibold">
-            Sidebar Placeholder...
+            <Sider
+              topGames={topGames}
+              activeGameId={activeGameId}
+              onGameSelect={handleGameSelect}
+              onRecommendationSelect={handleRecommendationSelect}
+            />
           </span>
         </aside>
 
